@@ -12,7 +12,7 @@
   }));
   const prefix = location.pathname.includes('/work/') ? '../../' : './';
   fetch(prefix + 'site.config.json').then(r => r.json()).then(config => {
-    const links = { email: config.email && `mailto:${config.email}`, whatsapp: config.whatsapp && `https://wa.me/${config.whatsapp.replace(/\D/g,'')}`, linkedin: config.linkedin, github: config.github };
+    const links = { email: config.email && `mailto:${config.email}`, whatsapp: config.whatsapp && `https://wa.me/${config.whatsapp.replace(/\D/g,'')}`, linkedin: config.linkedin };
     let hasContact = false;
     Object.entries(links).forEach(([key, url]) => { const a = document.querySelector(`[data-contact="${key}"]`); if (a && url) { a.href = url; a.hidden = false; hasContact = true; if (/^https?:/.test(url)) {a.target='_blank';a.rel='noopener noreferrer';} } });
     const placeholder = document.querySelector('.contact-placeholder'); if (placeholder && hasContact) placeholder.hidden = true;

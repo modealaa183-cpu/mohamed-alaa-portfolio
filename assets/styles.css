@@ -63,3 +63,72 @@ html{scroll-padding-top:78px}body{background:#080d19}body:before{display:none}
 .case-gallery figure img{display:block;width:100%;height:auto;aspect-ratio:1920/1250;object-fit:contain;border-radius:10px}
 .case-gallery figcaption{color:#d3e3ed;font-size:13px;margin:12px 4px 2px}
 @media(max-width:720px){.case-gallery-grid{grid-template-columns:1fr}.case-gallery{margin-bottom:50px}}
+
+/* Wide editorial hero and continuous violet studio lighting */
+main#top:has(.hero-wide){background:radial-gradient(ellipse at 7% 38%,#312345 0%,transparent 39%),radial-gradient(ellipse at 92% 65%,#33254a 0%,transparent 36%),linear-gradient(180deg,#0c101b 0%,#141322 31%,#100f1b 55%,#1a1526 100%)}
+.hero.hero-wide{display:block;position:relative;min-height:clamp(650px,54vw,870px);padding:0;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 50% 57%,#594176 0%,#2c203d 30%,#171422 58%,#0b0e18 88%)}
+.hero-wide .hero-content{display:contents;position:static;z-index:auto;padding:0}
+.hero.hero-wide .hero-content h1{position:absolute;z-index:1;top:6%;left:0;width:100%;max-width:none;text-align:center;margin:0;font-weight:800;line-height:.96;letter-spacing:-.065em;pointer-events:none}
+.hero-word{display:block;font-size:clamp(80px,16.6vw,280px);line-height:.94;letter-spacing:-.078em;color:#ede9f7;white-space:nowrap;text-shadow:0 5px 70px #bfa0ff25}
+.hero-subline{display:flex;align-items:center;justify-content:space-between;width:90%;margin:1.5vw auto 0;font-size:clamp(34px,6.3vw,115px);line-height:1.07;letter-spacing:-.07em;white-space:nowrap}
+.hero-wide .hero-subline em{color:#b597ff;-webkit-text-fill-color:#b597ff}
+.hero-wide .hero-foreground{position:absolute;z-index:2;left:50%;bottom:0;transform:translateX(-37%);height:92%;width:auto;max-width:72%;object-fit:contain;object-position:bottom center;pointer-events:none;filter:drop-shadow(0 5px 24px #08061045)}
+.hero-wide .hero-description{position:absolute;z-index:3;left:5%;bottom:6%;width:25%;max-width:355px;margin:0;color:#e1dcea;font-size:clamp(16px,1.45vw,23px);line-height:1.58;text-shadow:0 1px 8px #090812}
+.hero-wide .hero-actions{position:absolute;z-index:3;right:5%;bottom:6%;display:flex;flex-direction:column;align-items:stretch;gap:10px}
+.hero-wide .hero-actions .btn{justify-content:center;font-size:16px;padding:17px 23px}
+.hero-editorial+.work-section{border-top:1px solid #ffffff13}
+.work-section{background:transparent;border-block:1px solid #ffffff0b}
+.project-card{background:linear-gradient(150deg,#201b30ee,#151623f5);border-color:#ffffff16;box-shadow:0 18px 55px #07050e50}
+.project-card:hover{border-color:#a987ee}
+.service-card{background:linear-gradient(155deg,#2b213bda,#171726f7);border:1px solid #ffffff16;border-radius:18px;box-shadow:0 14px 44px #08061155}
+.service-card:hover{border-color:#ac8cf1;transform:translateY(-4px)}
+.service-card-top{margin-bottom:30px}
+.service-symbol{display:grid;place-items:center;width:56px;height:56px;border:1px solid #a88af648;border-radius:15px;background:linear-gradient(145deg,#9467ed30,#49336b44);color:#d3b9ff;box-shadow:0 8px 22px #150c3a45}
+.service-symbol svg{width:29px;height:29px}
+.service-number{font-weight:600;color:#aaa2c1}
+.contact-section{position:relative;padding-top:92px;padding-bottom:105px}
+.contact-title{display:flex;align-items:center;gap:17px;color:#c2a9ff;font:800 clamp(20px,2.4vw,32px)/1.2 Manrope,Arial,sans-serif;letter-spacing:.14em;margin:0}
+.contact-title .eyebrow-line{width:40px;background:#a98bf4}
+.contact-spark{width:60px;height:60px;display:grid;place-items:center;color:#cbb1ff;border-radius:50%;background:#8a62d81b;box-shadow:0 0 45px #9567df32}
+.contact-spark svg{width:48px;height:48px}
+.contact-section>h2{font-size:clamp(46px,6.5vw,93px);line-height:1.03;letter-spacing:-.055em;margin:23px 0}
+.contact-layout{gap:24px;grid-template-columns:1.6fr 1fr;align-items:stretch}
+.contact-form-panel,.contact-side{border:1px solid #c3a1ff29;border-radius:22px;background:linear-gradient(155deg,#2b213c,#161525 72%);box-shadow:0 24px 65px #08061060}
+.contact-form-panel{padding:36px}.contact-side{padding:38px;display:flex;flex-direction:column}
+.contact-form-panel input,.contact-form-panel select,.contact-form-panel textarea{background:#100f1d;border:1px solid #bd9cf330;border-radius:9px;min-height:47px}
+.contact-form-panel textarea{min-height:144px}
+.contact-form-panel input::placeholder,.contact-form-panel textarea::placeholder{color:#a39bb6}
+.contact-form-panel .btn-primary{border-radius:40px;font-size:15px;gap:30px}
+.contact-side-label{font-weight:800;color:#c0a4fb;font-size:13px}
+.contact-link{padding:22px 0;font-size:22px;border-color:#ffffff20}
+.contact-link span{color:#c0a4fb}
+.contact-link:hover{color:#c9b2ff}
+.contact-availability{margin-top:auto;padding-top:42px;line-height:1.5}
+.form-status{color:#bbb3cc}
+.footer{background:#0c0b14;border-color:#ffffff15}
+@media(max-width:1000px) and (min-width:761px){
+.hero.hero-wide{min-height:680px}
+.hero-wide .hero-foreground{height:83%;max-width:76%}
+.hero-wide .hero-description{width:24%;font-size:16px}
+.hero-wide .hero-actions .btn{font-size:14px}
+.contact-layout{gap:20px}
+.contact-side{padding:28px}
+}
+@media(max-width:760px){
+.hero.hero-wide{min-height:0;padding:clamp(425px,110vw,700px) 6% 35px;text-align:center}
+.hero.hero-wide .hero-content h1{top:25px;letter-spacing:-.05em}
+.hero-word{font-size:clamp(54px,16vw,125px);letter-spacing:-.07em}
+.hero-subline{width:90%;font-size:clamp(21px,6.4vw,45px);margin:9px auto 0;letter-spacing:-.055em}
+.hero-wide .hero-foreground{top:clamp(105px,33vw,225px);bottom:auto;height:clamp(300px,78vw,490px);width:auto;max-width:88%;transform:translateX(-37%)}
+.hero-wide .hero-description{position:relative;left:auto;bottom:auto;width:100%;max-width:440px;margin:0 auto 20px;font-size:17px}
+.hero-wide .hero-actions{position:relative;right:auto;bottom:auto;flex-direction:row;justify-content:center;flex-wrap:wrap;gap:9px}
+.hero-wide .hero-actions .btn{padding:15px 18px;font-size:14px}
+.contact-layout{grid-template-columns:1fr}
+.contact-section{padding-top:62px;padding-bottom:68px}
+.contact-section>h2{font-size:clamp(43px,9.7vw,70px)}
+.contact-form-panel,.contact-side{padding:24px}
+.contact-spark{width:47px;height:47px}.contact-spark svg{width:39px;height:39px}
+.contact-link{font-size:19px}
+.service-card-top{margin-bottom:24px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}

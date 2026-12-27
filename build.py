@@ -89,7 +89,7 @@ home=head('Marketing Technology & AI Solutions Specialist','Dashboards, automati
 .hero-wide .hero-content{position:static;z-index:auto;display:contents;padding:0}
 .hero-wide .hero-kicker{position:absolute;top:5%;left:0;right:0;z-index:3;justify-content:center;text-align:center;margin:0}
 .hero.hero-wide .hero-content h1{position:absolute;z-index:1;top:14%;left:0;width:100%;max-width:none;text-align:center;font-size:clamp(64px,10.5vw,176px);line-height:1.02;letter-spacing:-.065em;margin:0;font-weight:800}
-.hero-wide .hero-foreground{position:absolute;z-index:2;left:50%;bottom:0;transform:translateX(-50%);height:89%;width:auto;max-width:68%;object-fit:contain;object-position:bottom center;pointer-events:none}
+.hero-wide .hero-foreground{position:absolute;z-index:2;left:50%;bottom:0;transform:translateX(-37%);height:89%;width:auto;max-width:68%;object-fit:contain;object-position:bottom center;pointer-events:none}
 .hero-wide .hero-description{position:absolute;z-index:3;left:5%;bottom:5%;width:22%;max-width:300px;margin:0;color:#d0d3df;font-size:clamp(14px,1.25vw,19px);line-height:1.6}
 .hero-wide .hero-actions{position:absolute;z-index:3;right:5%;bottom:5%;display:flex;flex-direction:column;align-items:stretch;gap:10px}
 .hero-wide .hero-actions .btn{justify-content:center}

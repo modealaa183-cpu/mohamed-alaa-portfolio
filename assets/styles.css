@@ -132,3 +132,15 @@ main#top:has(.hero-wide){background:radial-gradient(ellipse at 7% 38%,#312345 0%
 .service-card-top{margin-bottom:24px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Personal-brand hero: keep the portrait placement unchanged. */
+.hero.hero-wide .hero-content h1{top:6%;width:100%;margin:0}
+.hero-wide .hero-word{font-size:clamp(64px,12.6vw,208px);line-height:1.02;letter-spacing:-.067em;color:#ede9f7;white-space:nowrap}
+.hero-wide .hero-copy{position:absolute;z-index:3;left:5%;bottom:6%;width:28%;max-width:405px;text-align:left}
+.hero-wide .hero-role{font-family:Manrope,Arial,sans-serif;font-size:clamp(23px,2.3vw,36px);font-weight:800;letter-spacing:-.045em;line-height:1.2;margin:0 0 16px;color:#f4efff;text-shadow:0 2px 14px #0a0814}
+.hero-wide .hero-role em{font-style:normal;color:#c0a5ff}
+.hero-wide .hero-copy .hero-description{position:static;width:auto;max-width:none;margin:0 0 25px;font-size:clamp(15px,1.35vw,21px);line-height:1.58}
+.hero-wide .hero-copy .hero-actions{position:static;display:flex;flex-direction:row;align-items:center;gap:10px;flex-wrap:wrap}
+.hero-wide .hero-copy .hero-actions .btn{justify-content:center;font-size:16px;padding:17px 23px;gap:14px}
+@media(max-width:1000px) and (min-width:761px){.hero-wide .hero-copy{width:25%}.hero-wide .hero-role{font-size:23px}.hero-wide .hero-copy .hero-description{font-size:15px}.hero-wide .hero-copy .hero-actions .btn{font-size:14px;padding:15px 18px}}
+@media(max-width:760px){.hero.hero-wide .hero-content h1{top:25px}.hero-wide .hero-word{font-size:clamp(39px,11.7vw,93px);letter-spacing:-.058em}.hero-wide .hero-copy{position:relative;left:auto;bottom:auto;width:100%;max-width:475px;margin:0 auto;text-align:center}.hero-wide .hero-role{font-size:clamp(25px,6.5vw,33px);margin:0 auto 12px}.hero-wide .hero-copy .hero-description{font-size:17px;margin:0 auto 20px}.hero-wide .hero-copy .hero-actions{justify-content:center}.hero-wide .hero-copy .hero-actions .btn{font-size:14px;padding:15px 18px}}

@@ -154,9 +154,9 @@ service_html=''.join(f'''<article class="service-card"><div class="service-card-
 home=head('Marketing Technology & AI Solutions Specialist','Dashboards, automation, marketing analytics and better digital experiences built by Mohamed Alaa.')+header()+'''
 <main id="top"><section id="home" class="hero hero-editorial hero-wide">
 <div class="hero-content"><h1><span class="hero-word">Mohamed Alaa</span></h1>
-<div class="hero-copy"><h2 class="hero-role">Marketing Technology<br><em>&amp; AI Solutions</em></h2>
+<div class="hero-copy"><h2 class="hero-role">Digital Marketing, MarTech<br><em>&amp; AI Solutions</em></h2>
 <p class="hero-description">I build dashboards, digital tools and smarter workflows that make business simpler.</p>
-<div class="hero-actions"><a class="btn btn-primary" href="#work">View My Work <span>↗</span></a><a class="btn btn-outline" href="#contact">Let's Talk <span>↗</span></a></div></div>
+<div class="hero-actions"><a class="btn btn-primary" href="#work">View My Work</a><a class="btn btn-outline" href="#contact">Let's Talk</a></div></div>
 </div><img class="hero-foreground" src="assets/mohamed-hero-foreground.svg" width="980" height="941" alt="Mohamed Alaa" fetchpriority="high" decoding="async"></section>
 <section id="work" class="section work-section"><div class="container"><div class="section-head"><div><h2>Selected work.<br><em>Real solutions.</em></h2></div></div><div class="filters" aria-label="Filter projects"><button class="filter active" type="button" data-filter="All" aria-pressed="true">All Work</button><button class="filter" type="button" data-filter="Analytics" aria-pressed="false">Analytics</button><button class="filter" type="button" data-filter="Products" aria-pressed="false">Products</button><button class="filter" type="button" data-filter="Web" aria-pressed="false">Web</button><button class="filter" type="button" data-filter="Tools" aria-pressed="false">Tools</button></div><div class="project-grid">'''+''.join(projectcard(p) for p in projects)+'''</div></div></section>
 

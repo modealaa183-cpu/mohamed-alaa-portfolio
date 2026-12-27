@@ -1,5 +1,11 @@
 import json,html,pathlib
 root=pathlib.Path(__file__).parent
+# Content-addressed stylesheet prevents stale CSS after each GitHub Pages publish.
+import hashlib
+_style_bytes=(root/'assets/styles.css').read_bytes()
+_style_hash=hashlib.sha1(('blob '+str(len(_style_bytes))).encode()+bytes([0])+_style_bytes).hexdigest()[:12]
+style_asset='assets/styles-'+_style_hash+'.css'
+(root/style_asset).write_bytes(_style_bytes)
 # Unpack user-approved, original dashboard screenshots at build time.
 # GitHub web uploads retain ZIP archives rather than extracting them.
 import zipfile
@@ -69,7 +75,7 @@ def visual(p,large=False):
  return f'''<div class="project-art art-{p['color']} {'project-art-large' if large else ''}" aria-hidden="true"><div class="art-top"><span class="art-dots"><i></i><i></i><i></i></span><span>INTELLIGENCE / {p['number']}</span></div><div class="art-interface"><div class="art-rail"><b></b><b></b><b></b><b></b></div><div class="art-main"><div class="art-lines"><span></span><span></span></div><div class="art-stats"><div><small>INSIGHT</small><strong>↗</strong></div><div><small>ANALYSIS</small><strong>◎</strong></div><div><small>SYSTEM</small><strong>⌁</strong></div></div><svg viewBox="0 0 360 140" preserveAspectRatio="none"><defs><linearGradient id="fill-{p['number']}" x1="0" x2="0" y1="0" y2="1"><stop stop-color="currentColor" stop-opacity=".27"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs><path d="M0 115 C40 110 38 50 86 78 S146 125 189 68 244 89 284 35 327 62 360 14 L360 140 L0 140Z" fill="url(#fill-{p['number']})"/><path d="M0 115 C40 110 38 50 86 78 S146 125 189 68 244 89 284 35 327 62 360 14" fill="none" stroke="currentColor" stroke-width="3"/></svg><div class="art-bottom"><span></span><span></span><span></span></div></div></div></div>'''
 def head(title,description,depth=0):
  prefix='../'*depth
- return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#080e18"><meta name="description" content="{e(description)}"><title>{e(title)} | Mohamed Alaa</title><link rel="icon" type="image/svg+xml" href="{prefix}assets/favicon.svg"><link rel="stylesheet" href="{prefix}assets/styles.css"><meta property="og:type" content="website"><meta property="og:title" content="{e(title)} | Mohamed Alaa"><meta property="og:description" content="{e(description)}"><meta property="og:image" content="{prefix}assets/og.svg"><script defer src="{prefix}assets/site.js"></script></head><body>'''
+ return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#080e18"><meta name="description" content="{e(description)}"><title>{e(title)} | Mohamed Alaa</title><link rel="icon" type="image/svg+xml" href="{prefix}assets/favicon.svg"><link rel="stylesheet" href="{prefix}{style_asset}"><meta property="og:type" content="website"><meta property="og:title" content="{e(title)} | Mohamed Alaa"><meta property="og:description" content="{e(description)}"><meta property="og:image" content="{prefix}assets/og.svg"><script defer src="{prefix}assets/site.js"></script></head><body>'''
 def header(depth=0):
  prefix='../'*depth
  return f'''<header class="nav-wrap"><nav class="nav container" aria-label="Main navigation"><a class="brand" href="{prefix}index.html" aria-label="Mohamed Alaa home"><img class="ma-logo" src="{prefix}assets/ma-mark.svg" alt="" width="46" height="34"><span class="brand-name">MOHAMED ALAA<small>MARKETING × TECHNOLOGY</small></span></a><button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button><div class="nav-links" id="nav-links"><a href="{prefix}index.html#home">Home</a><a href="{prefix}index.html#services">Services</a><a href="{prefix}index.html#work">Work</a><a href="{prefix}index.html#contact">Contact</a></div><a class="nav-cta" href="{prefix}index.html#contact">Hire Me <span aria-hidden="true">↗</span></a></nav></header>'''

@@ -84,12 +84,26 @@ services=[('01','chart-no-axes-combined','Marketing Dashboards & Reporting','Mak
 service_icons=['◫','⤳','▣','◎','▧']
 service_html=''.join(f'''<article class="service-card"><div class="service-card-top"><span class="service-symbol">{service_icons[i]}</span><span class="service-number">{x[0]}</span></div><h3>{x[2]}</h3><strong>{x[3]}</strong><p>{x[4]}</p><a href="#contact">Discuss a project <span aria-hidden="true">↗</span></a></article>''' for i,x in enumerate(services))
 home=head('Marketing Technology & AI Solutions Specialist','Dashboards, automation, marketing analytics and better digital experiences built by Mohamed Alaa.')+header()+'''
-<main id="top"><section id="home" class="hero hero-editorial container">
+<style>
+.hero.hero-wide{position:relative;display:flex;align-items:center;min-height:clamp(580px,48vw,760px);padding:0;overflow:hidden;isolation:isolate;background:#080e18;gap:0}
+.hero-wide .hero-wide-photo{position:absolute;inset:0 0 0 26%;z-index:-1;overflow:hidden}
+.hero-wide-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:55% center}
+.hero-wide .hero-wide-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#080e18 0%,rgba(8,14,24,.91) 12%,rgba(8,14,24,.48) 29%,transparent 49%),linear-gradient(0deg,rgba(8,14,24,.32),transparent 32%)}
+.hero-wide .hero-content{width:100%;max-width:1440px;margin-inline:auto;padding:70px max(5%,calc((100vw - 1320px)/2));box-sizing:border-box}
+.hero-wide .hero-description{max-width:440px;color:#d0d3df}
+@media(max-width:760px){
+.hero.hero-wide{display:flex;flex-direction:column;align-items:stretch;min-height:0}
+.hero-wide .hero-wide-photo{position:relative;inset:auto;z-index:0;aspect-ratio:16/10;order:-1}
+.hero-wide .hero-wide-photo:after{background:linear-gradient(0deg,#080e18,transparent 35%)}
+.hero-wide .hero-content{padding:16px 6% 42px}
+.hero-wide h1{letter-spacing:-2px}
+}
+</style><main id="top"><section id="home" class="hero hero-editorial hero-wide">
 <div class="hero-content"><p class="hero-kicker"><span class="kicker-dot"></span> MARKETING × DATA × AI</p>
 <h1>Marketing<br>Technology &amp;<br><em>AI Solutions.</em></h1>
 <p class="hero-description">I build dashboards, digital tools and smarter workflows that make business simpler.</p>
 <div class="hero-actions"><a class="btn btn-primary" href="#work">View My Work <span>↗</span></a><a class="btn btn-outline" href="#contact">Let's Talk <span>↗</span></a></div>
-</div><div class="hero-portrait" aria-label="Mohamed Alaa portrait"><span class="hero-big-mark" aria-hidden="true">MA</span><img class="hero-person" src="assets/mohamed-hero-cutout.webp" width="620" height="849" alt="Mohamed Alaa wearing a cream blazer and black shirt" fetchpriority="high" decoding="async"><span class="hero-portrait-caption">MOHAMED ALAA&nbsp; / &nbsp;EGYPT</span></div></section>
+</div><div class="hero-wide-photo"><img src="assets/mohamed-hero-wide.svg" width="1600" height="900" alt="Mohamed Alaa" fetchpriority="high" decoding="async"></div></section>
 <section id="work" class="section work-section"><div class="container"><div class="section-head"><div><p class="eyebrow"><span class="eyebrow-line"></span> 01 / SELECTED WORK</p><h2>Selected work.<br><em>Real solutions.</em></h2></div><p>Products, dashboards and digital experiences.</p></div><div class="filters" aria-label="Filter projects"><button class="filter active" type="button" data-filter="All" aria-pressed="true">All Work</button><button class="filter" type="button" data-filter="Analytics" aria-pressed="false">Analytics</button><button class="filter" type="button" data-filter="Products" aria-pressed="false">Products</button><button class="filter" type="button" data-filter="Web" aria-pressed="false">Web</button><button class="filter" type="button" data-filter="Tools" aria-pressed="false">Tools</button></div><div class="project-grid">'''+''.join(projectcard(p) for p in projects)+'''</div><p class="work-note">Project previews are demos with fictional information.</p></div></section>
 
 <section id="services" class="section container"><div class="section-head"><div><p class="eyebrow"><span class="eyebrow-line"></span> 02 / SERVICES</p><h2>What I can<br><em>build for you.</em></h2></div><p>Useful digital solutions tailored to your business.</p></div><div class="services-grid">'''+service_html+'''</div></section>

@@ -85,27 +85,25 @@ service_icons=['◫','⤳','▣','◎','▧']
 service_html=''.join(f'''<article class="service-card"><div class="service-card-top"><span class="service-symbol">{service_icons[i]}</span><span class="service-number">{x[0]}</span></div><h3>{x[2]}</h3><strong>{x[3]}</strong><p>{x[4]}</p><a href="#contact">Discuss a project <span aria-hidden="true">↗</span></a></article>''' for i,x in enumerate(services))
 home=head('Marketing Technology & AI Solutions Specialist','Dashboards, automation, marketing analytics and better digital experiences built by Mohamed Alaa.')+header()+'''
 <style>
-.hero.hero-wide{position:relative;display:flex;align-items:center;min-height:clamp(580px,49vw,760px);padding:0;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 73% 48%,#29203e 0%,#141525 38%,#080e18 76%);gap:0}
-.hero-wide .hero-content{position:static;z-index:auto;width:100%;max-width:1440px;margin-inline:auto;padding:65px max(5%,calc((100vw - 1320px)/2));box-sizing:border-box}
-.hero.hero-wide .hero-content h1{position:relative;z-index:1;font-size:clamp(54px,7.5vw,116px);line-height:1.08;letter-spacing:-.055em;max-width:760px}
-.hero-wide .hero-kicker,.hero-wide .hero-description,.hero-wide .hero-actions{position:relative;z-index:3}
-.hero-wide .hero-description{max-width:420px;color:#d0d3df}
-.hero-wide .hero-foreground{position:absolute;z-index:2;right:8%;bottom:0;height:100%;width:auto;max-width:64%;object-fit:contain;object-position:bottom right;pointer-events:none}
-@media(max-width:950px) and (min-width:761px){
-.hero.hero-wide .hero-content h1{font-size:clamp(48px,6.4vw,70px)}
-.hero-wide .hero-foreground{right:-4%;max-width:61%}
-.hero-wide .hero-description{max-width:340px}
-}
+.hero.hero-wide{position:relative;display:block;min-height:clamp(640px,53vw,850px);padding:0;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 50% 58%,#35284c 0%,#181727 44%,#080e18 82%)}
+.hero-wide .hero-content{position:static;z-index:auto;display:contents;padding:0}
+.hero-wide .hero-kicker{position:absolute;top:5%;left:0;right:0;z-index:3;justify-content:center;text-align:center;margin:0}
+.hero.hero-wide .hero-content h1{position:absolute;z-index:1;top:14%;left:0;width:100%;max-width:none;text-align:center;font-size:clamp(64px,10.5vw,176px);line-height:1.02;letter-spacing:-.065em;margin:0;font-weight:800}
+.hero-wide .hero-foreground{position:absolute;z-index:2;left:50%;bottom:0;transform:translateX(-50%);height:89%;width:auto;max-width:68%;object-fit:contain;object-position:bottom center;pointer-events:none}
+.hero-wide .hero-description{position:absolute;z-index:3;left:5%;bottom:5%;width:22%;max-width:300px;margin:0;color:#d0d3df;font-size:clamp(14px,1.25vw,19px);line-height:1.6}
+.hero-wide .hero-actions{position:absolute;z-index:3;right:5%;bottom:5%;display:flex;flex-direction:column;align-items:stretch;gap:10px}
+.hero-wide .hero-actions .btn{justify-content:center}
 @media(max-width:760px){
-.hero.hero-wide{display:block;min-height:0}
-.hero.hero-wide .hero-content{padding:32px 6% 34px}
-.hero.hero-wide .hero-content h1{font-size:clamp(44px,10vw,72px);margin-bottom:clamp(220px,62vw,370px);letter-spacing:-.045em}
-.hero-wide .hero-foreground{height:auto;width:68%;max-width:400px;right:-4%;bottom:auto;top:clamp(145px,35vw,250px)}
-.hero-wide .hero-description{max-width:100%}
+.hero.hero-wide{min-height:0;padding:clamp(410px,106vw,680px) 6% 30px;text-align:center}
+.hero-wide .hero-kicker{top:22px;font-size:11px}
+.hero.hero-wide .hero-content h1{top:58px;font-size:clamp(40px,11.5vw,86px);line-height:1.05;letter-spacing:-.06em}
+.hero-wide .hero-foreground{top:clamp(125px,31vw,235px);bottom:auto;height:clamp(270px,72vw,450px);max-width:86%;width:auto}
+.hero-wide .hero-description{position:relative;left:auto;bottom:auto;width:100%;max-width:420px;margin:0 auto 18px}
+.hero-wide .hero-actions{position:relative;right:auto;bottom:auto;flex-direction:row;justify-content:center;flex-wrap:wrap}
 }
 </style><main id="top"><section id="home" class="hero hero-editorial hero-wide">
 <div class="hero-content"><p class="hero-kicker"><span class="kicker-dot"></span> MARKETING × DATA × AI</p>
-<h1>Marketing<br>Technology &amp;<br><em>AI Solutions.</em></h1>
+<h1>Marketing Technology<br><em>&amp; AI Solutions.</em></h1>
 <p class="hero-description">I build dashboards, digital tools and smarter workflows that make business simpler.</p>
 <div class="hero-actions"><a class="btn btn-primary" href="#work">View My Work <span>↗</span></a><a class="btn btn-outline" href="#contact">Let's Talk <span>↗</span></a></div>
 </div><img class="hero-foreground" src="assets/mohamed-hero-foreground.svg" width="980" height="941" alt="Mohamed Alaa" fetchpriority="high" decoding="async"></section>

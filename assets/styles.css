@@ -148,3 +148,15 @@ main#top:has(.hero-wide){background:radial-gradient(ellipse at 7% 38%,#312345 0%
 /* Fit the complete name and the left copy within the laptop viewport. */
 @media(min-width:761px){.hero.hero-wide{min-height:clamp(625px,calc(100svh - 78px),870px)}.hero-wide .hero-word{font-size:clamp(54px,11.2vw,190px);letter-spacing:-.065em}.hero.hero-wide .hero-content h1{top:6%;left:3%;width:94%}.hero-wide .hero-copy{bottom:6%}}
 @media(max-width:760px){.hero-wide .hero-word{font-size:clamp(35px,10.9vw,82px)}.hero.hero-wide .hero-content h1{left:3%;width:94%}}
+
+/* Try a light navigation strip; full contrast on desktop and mobile. */
+.nav-wrap{background:#f7f5fa;border-bottom:1px solid #e2dce9;box-shadow:0 5px 20px #08061016;color:#211b31}
+.nav .ma-logo{filter:brightness(.27) saturate(1.4)}
+.nav .brand-name{color:#221b31}.nav .brand-name small{color:#665b78}
+.nav-links a{color:#443c53}.nav-links a:hover{color:#7049c8}
+.nav-cta{color:#272038;border-color:#8d6bd6}.nav-cta span{color:#7049c8}.nav-cta:hover{background:#ede6fc}
+.menu-toggle span{background:#241b38}
+@media(max-width:800px){.nav-links{background:#f7f5fa;border-color:#e2dce9}.nav-links a{color:#443c53}}
+/* Keep the portrait fixed; soften the name and lower it slightly. */
+@media(min-width:761px){.hero.hero-wide .hero-content h1{top:10%}.hero-wide .hero-word{letter-spacing:-.065em}}
+@media(max-width:760px){.hero.hero-wide .hero-content h1{top:31px}}

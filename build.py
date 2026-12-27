@@ -109,7 +109,7 @@ contact_status='Prepare an inquiry in your email app. Nothing is sent until you 
 service_html=''.join(f'''<article class="service-card"><div class="service-card-top"><span class="service-symbol">{service_icons[i]}</span><span class="service-number">{x[0]}</span></div><h3>{x[2]}</h3><strong>{x[3]}</strong><p>{x[4]}</p><a href="#contact">Discuss a project <span aria-hidden="true">↗</span></a></article>''' for i,x in enumerate(services))
 home=head('Marketing Technology & AI Solutions Specialist','Dashboards, automation, marketing analytics and better digital experiences built by Mohamed Alaa.')+header()+'''
 <main id="top"><section id="home" class="hero hero-editorial hero-wide">
-<div class="hero-content"><h1><span class="hero-word">MOHAMED ALAA</span></h1>
+<div class="hero-content"><h1><span class="hero-word">Mohamed Alaa</span></h1>
 <div class="hero-copy"><h2 class="hero-role">Marketing Technology<br><em>&amp; AI Solutions</em></h2>
 <p class="hero-description">I build dashboards, digital tools and smarter workflows that make business simpler.</p>
 <div class="hero-actions"><a class="btn btn-primary" href="#work">View My Work <span>↗</span></a><a class="btn btn-outline" href="#contact">Let's Talk <span>↗</span></a></div></div>

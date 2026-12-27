@@ -85,25 +85,30 @@ service_icons=['◫','⤳','▣','◎','▧']
 service_html=''.join(f'''<article class="service-card"><div class="service-card-top"><span class="service-symbol">{service_icons[i]}</span><span class="service-number">{x[0]}</span></div><h3>{x[2]}</h3><strong>{x[3]}</strong><p>{x[4]}</p><a href="#contact">Discuss a project <span aria-hidden="true">↗</span></a></article>''' for i,x in enumerate(services))
 home=head('Marketing Technology & AI Solutions Specialist','Dashboards, automation, marketing analytics and better digital experiences built by Mohamed Alaa.')+header()+'''
 <style>
-.hero.hero-wide{position:relative;display:flex;align-items:center;min-height:clamp(580px,48vw,760px);padding:0;overflow:hidden;isolation:isolate;background:#080e18;gap:0}
-.hero-wide .hero-wide-photo{position:absolute;inset:0 0 0 26%;z-index:-1;overflow:hidden}
-.hero-wide-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:55% center}
-.hero-wide .hero-wide-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#080e18 0%,rgba(8,14,24,.91) 12%,rgba(8,14,24,.48) 29%,transparent 49%),linear-gradient(0deg,rgba(8,14,24,.32),transparent 32%)}
-.hero-wide .hero-content{width:100%;max-width:1440px;margin-inline:auto;padding:70px max(5%,calc((100vw - 1320px)/2));box-sizing:border-box}
-.hero-wide .hero-description{max-width:440px;color:#d0d3df}
+.hero.hero-wide{position:relative;display:flex;align-items:center;min-height:clamp(580px,49vw,760px);padding:0;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 73% 48%,#29203e 0%,#141525 38%,#080e18 76%);gap:0}
+.hero-wide .hero-content{position:static;z-index:auto;width:100%;max-width:1440px;margin-inline:auto;padding:65px max(5%,calc((100vw - 1320px)/2));box-sizing:border-box}
+.hero.hero-wide .hero-content h1{position:relative;z-index:1;font-size:clamp(54px,6.5vw,104px);line-height:1.08;letter-spacing:-.055em;max-width:760px}
+.hero-wide .hero-kicker,.hero-wide .hero-description,.hero-wide .hero-actions{position:relative;z-index:3}
+.hero-wide .hero-description{max-width:420px;color:#d0d3df}
+.hero-wide .hero-foreground{position:absolute;z-index:2;right:2%;bottom:0;height:100%;width:auto;max-width:64%;object-fit:contain;object-position:bottom right;pointer-events:none}
+@media(max-width:950px) and (min-width:761px){
+.hero.hero-wide .hero-content h1{font-size:clamp(48px,6.4vw,70px)}
+.hero-wide .hero-foreground{right:-4%;max-width:61%}
+.hero-wide .hero-description{max-width:340px}
+}
 @media(max-width:760px){
-.hero.hero-wide{display:flex;flex-direction:column;align-items:stretch;min-height:0}
-.hero-wide .hero-wide-photo{position:relative;inset:auto;z-index:0;aspect-ratio:16/10;order:-1}
-.hero-wide .hero-wide-photo:after{background:linear-gradient(0deg,#080e18,transparent 35%)}
-.hero-wide .hero-content{padding:16px 6% 42px}
-.hero-wide h1{letter-spacing:-2px}
+.hero.hero-wide{display:block;min-height:0}
+.hero.hero-wide .hero-content{padding:32px 6% 34px}
+.hero.hero-wide .hero-content h1{font-size:clamp(44px,10vw,72px);margin-bottom:clamp(220px,62vw,370px);letter-spacing:-.045em}
+.hero-wide .hero-foreground{height:auto;width:68%;max-width:400px;right:-4%;bottom:auto;top:clamp(145px,35vw,250px)}
+.hero-wide .hero-description{max-width:100%}
 }
 </style><main id="top"><section id="home" class="hero hero-editorial hero-wide">
 <div class="hero-content"><p class="hero-kicker"><span class="kicker-dot"></span> MARKETING × DATA × AI</p>
 <h1>Marketing<br>Technology &amp;<br><em>AI Solutions.</em></h1>
 <p class="hero-description">I build dashboards, digital tools and smarter workflows that make business simpler.</p>
 <div class="hero-actions"><a class="btn btn-primary" href="#work">View My Work <span>↗</span></a><a class="btn btn-outline" href="#contact">Let's Talk <span>↗</span></a></div>
-</div><div class="hero-wide-photo"><img src="assets/mohamed-hero-wide.svg" width="1600" height="900" alt="Mohamed Alaa" fetchpriority="high" decoding="async"></div></section>
+</div><img class="hero-foreground" src="assets/mohamed-hero-foreground.svg" width="980" height="941" alt="Mohamed Alaa" fetchpriority="high" decoding="async"></section>
 <section id="work" class="section work-section"><div class="container"><div class="section-head"><div><p class="eyebrow"><span class="eyebrow-line"></span> 01 / SELECTED WORK</p><h2>Selected work.<br><em>Real solutions.</em></h2></div><p>Products, dashboards and digital experiences.</p></div><div class="filters" aria-label="Filter projects"><button class="filter active" type="button" data-filter="All" aria-pressed="true">All Work</button><button class="filter" type="button" data-filter="Analytics" aria-pressed="false">Analytics</button><button class="filter" type="button" data-filter="Products" aria-pressed="false">Products</button><button class="filter" type="button" data-filter="Web" aria-pressed="false">Web</button><button class="filter" type="button" data-filter="Tools" aria-pressed="false">Tools</button></div><div class="project-grid">'''+''.join(projectcard(p) for p in projects)+'''</div><p class="work-note">Project previews are demos with fictional information.</p></div></section>
 
 <section id="services" class="section container"><div class="section-head"><div><p class="eyebrow"><span class="eyebrow-line"></span> 02 / SERVICES</p><h2>What I can<br><em>build for you.</em></h2></div><p>Useful digital solutions tailored to your business.</p></div><div class="services-grid">'''+service_html+'''</div></section>

@@ -87,10 +87,10 @@ home=head('Marketing Technology & AI Solutions Specialist','Dashboards, automati
 <style>
 .hero.hero-wide{position:relative;display:flex;align-items:center;min-height:clamp(580px,49vw,760px);padding:0;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 73% 48%,#29203e 0%,#141525 38%,#080e18 76%);gap:0}
 .hero-wide .hero-content{position:static;z-index:auto;width:100%;max-width:1440px;margin-inline:auto;padding:65px max(5%,calc((100vw - 1320px)/2));box-sizing:border-box}
-.hero.hero-wide .hero-content h1{position:relative;z-index:1;font-size:clamp(54px,6.5vw,104px);line-height:1.08;letter-spacing:-.055em;max-width:760px}
+.hero.hero-wide .hero-content h1{position:relative;z-index:1;font-size:clamp(54px,7.5vw,116px);line-height:1.08;letter-spacing:-.055em;max-width:760px}
 .hero-wide .hero-kicker,.hero-wide .hero-description,.hero-wide .hero-actions{position:relative;z-index:3}
 .hero-wide .hero-description{max-width:420px;color:#d0d3df}
-.hero-wide .hero-foreground{position:absolute;z-index:2;right:2%;bottom:0;height:100%;width:auto;max-width:64%;object-fit:contain;object-position:bottom right;pointer-events:none}
+.hero-wide .hero-foreground{position:absolute;z-index:2;right:8%;bottom:0;height:100%;width:auto;max-width:64%;object-fit:contain;object-position:bottom right;pointer-events:none}
 @media(max-width:950px) and (min-width:761px){
 .hero.hero-wide .hero-content h1{font-size:clamp(48px,6.4vw,70px)}
 .hero-wide .hero-foreground{right:-4%;max-width:61%}

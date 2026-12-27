@@ -90,13 +90,57 @@ def preview_path(p):
  return 'assets/previews/'+p['slug']+'.'+ext
 def projectcard(p):
  return f'''<a class="project-card" data-category="{p['category']}" href="work/{p['slug']}/"><div class="project-card-art"><img src="{preview_path(p)}" alt="{e('Actual Identyra Studio website collage' if p['slug']=='identyra-studio' else 'Illustrative demo preview of '+p['title'])}" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"/></div><div class="project-card-info"><div class="project-eyebrow">{p['tag']} <span>/{p['number']}</span></div><h3>{p['title']} <span class="project-arrow" aria-hidden="true">↗</span></h3><p>{p['summary']}</p><div class="project-meta"><span>{p['status']}</span><span>View case study ↗</span></div></div></a>'''
-services=[('01','chart-no-axes-combined','Marketing Dashboards & Reporting','Make performance easier to understand.','Custom KPI views, channel reports, campaign comparisons and Google Sheets automation.'),('02','workflow','AI & Workflow Automation','Spend less time on repetitive work.','Automated reporting, data synchronization, AI-assisted summaries and lightweight workflows.'),('03','panels-top-left','Landing Pages & Websites','Give your next visitor a better experience.','Responsive landing pages, campaign experiences, lead-generation pages and performance setup.'),('04','radar','Social Media Analytics & Strategy','Find the signal behind the metrics.','Channel audits, content analysis, competitor reporting and actionable recommendations.'),('05','blocks','AI-Assisted Digital Solutions','Build a tool around your actual process.','Internal interfaces, workflow utilities, reporting tools and practical prototypes.')]
+services=[
+ [
+  "01",
+  "radar",
+  "Social Media Analytics & Strategy",
+  "Understand what makes content perform.",
+  "Channel audits, content planning, performance analysis and practical strategy recommendations."
+ ],
+ [
+  "02",
+  "blocks",
+  "AI-Assisted Digital Solutions",
+  "Turn business needs into useful tools.",
+  "AI-assisted product concepts, internal interfaces, workflow utilities and practical digital prototypes."
+ ],
+ [
+  "03",
+  "chart",
+  "Marketing Dashboards & Reporting",
+  "Make data easier to understand.",
+  "Data analysis, KPI dashboards, campaign comparisons, recurring reports and Google Sheets workflows."
+ ],
+ [
+  "04",
+  "workflow",
+  "AI & Workflow Automation",
+  "Simplify recurring tasks.",
+  "Lightweight workflow prototypes, reporting automation, data synchronization and AI-assisted summaries."
+ ],
+ [
+  "05",
+  "target",
+  "Paid Ads & Campaign Support",
+  "Support smarter campaign decisions.",
+  "Basic campaign setup support, ad performance tracking and reporting on key metrics."
+ ],
+ [
+  "06",
+  "film",
+  "Basic Video Editing & Design",
+  "Prepare practical creative assets.",
+  "Simple social media visuals, short-form video edits and basic Adobe creative workflows."
+ ]
+]
 icon_paths=[
- '<path d="M4 19V5m0 14h16"/><path d="m7 14 4-4 3 3 5-7"/><path d="M15 6h4v4"/>',
- '<rect x="3" y="3" width="6" height="6" rx="1.5"/><rect x="15" y="15" width="6" height="6" rx="1.5"/><path d="M9 6h6a3 3 0 0 1 3 3v6M6 9v6a3 3 0 0 0 3 3h6"/>',
- '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11M6 6.5h.01m3 0h.01"/>',
- '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="m12 12 7-7M12 3v3m9 6h-3"/>',
- '<rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/><path d="M13 7h8m-4-4v8M3 17h8m-4-4v8"/>'
+ "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><path d=\"m12 12 7-7M12 3v3m9 6h-3\"/>",
+ "<rect x=\"3\" y=\"3\" width=\"8\" height=\"8\" rx=\"2\"/><rect x=\"13\" y=\"13\" width=\"8\" height=\"8\" rx=\"2\"/><path d=\"M13 7h8m-4-4v8M3 17h8m-4-4v8\"/>",
+ "<path d=\"M4 19V5m0 14h16\"/><path d=\"m7 14 4-4 3 3 5-7\"/><path d=\"M15 6h4v4\"/>",
+ "<rect x=\"3\" y=\"3\" width=\"6\" height=\"6\" rx=\"1.5\"/><rect x=\"15\" y=\"15\" width=\"6\" height=\"6\" rx=\"1.5\"/><path d=\"M9 6h6a3 3 0 0 1 3 3v6M6 9v6a3 3 0 0 0 3 3h6\"/>",
+ "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"1.5\"/><path d=\"m16 8 5-5\"/>",
+ "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"m10 9 5 3-5 3zM6 5v14m12-14v14\"/>"
 ]
 service_icons=['<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+path+'</svg>' for path in icon_paths]
 def contact_anchor(key,label,url):
@@ -118,7 +162,7 @@ home=head('Marketing Technology & AI Solutions Specialist','Dashboards, automati
 
 <section id="services" class="section container"><div class="section-head"><div><p class="eyebrow"><span class="eyebrow-line"></span> 02 / SERVICES</p><h2>What I can<br><em>build for you.</em></h2></div></div><div class="services-grid">'''+service_html+'''</div></section>
 
-<section id="contact" class="section container contact-section"><div class="contact-top"><p class="contact-title"><span class="eyebrow-line"></span> CONTACT</p><span class="contact-spark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 30 30 10M13 10h17v17"/><circle cx="20" cy="20" r="18"/></svg></span></div><h2>Have a project<br><em>in mind?</em></h2><p>Let's build something useful.</p><div class="contact-layout"><div class="contact-form-panel"><form id="contact-form" novalidate><div class="field-row"><label>Your name <input name="name" required autocomplete="name" placeholder="Your name"></label><label>Email address <input name="email" type="email" required autocomplete="email" placeholder="you@company.com"></label></div><div class="field-row"><label>Company <small>(optional)</small><input name="company" placeholder="Company / organization"></label><label>What do you need?<select name="service" required><option value="">Select a service</option><option>Marketing Dashboards & Reporting</option><option>AI & Workflow Automation</option><option>Landing Pages & Websites</option><option>Social Media Analytics & Strategy</option><option>AI-Assisted Digital Solutions</option><option>Other / Not sure</option></select></label></div><label>Tell me about the project <textarea name="message" required rows="5" placeholder="What are you looking to solve?"></textarea></label><label>Budget range <small>(optional)</small><select name="budget"><option value="">Prefer to discuss</option><option>Under $500</option><option>$500–$1,500</option><option>$1,500–$5,000</option><option>$5,000+</option></select></label><div class="hidden-trap" aria-hidden="true"><label>Leave empty<input name="website" tabindex="-1" autocomplete="off"></label></div><button class="btn btn-primary" type="submit">Prepare My Inquiry <span>↗</span></button><p class="form-status" id="form-status" role="status">'''+e(contact_status)+''' </p></form></div><div class="contact-side"><span class="contact-side-label">CONTACT ME</span>'''+contact_links+''' <div class="contact-availability"><span class="live-dot"></span> OPEN TO REMOTE WORK & FREELANCE</div></div></div></section></main>'''+footer()
+<section id="contact" class="section container contact-section"><div class="contact-top"><p class="contact-title"><span class="eyebrow-line"></span> CONTACT</p><span class="contact-spark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 30 30 10M13 10h17v17"/><circle cx="20" cy="20" r="18"/></svg></span></div><h2>Have a project<br><em>in mind?</em></h2><p>Let's build something useful.</p><div class="contact-layout"><div class="contact-form-panel"><form id="contact-form" novalidate><div class="field-row"><label>Your name <input name="name" required autocomplete="name" placeholder="Your name"></label><label>Email address <input name="email" type="email" required autocomplete="email" placeholder="you@company.com"></label></div><div class="field-row"><label>Company <small>(optional)</small><input name="company" placeholder="Company / organization"></label><label>What do you need?<select name="service" required><option value="">Select a service</option><option>Social Media Analytics & Strategy</option><option>AI-Assisted Digital Solutions</option><option>Marketing Dashboards & Reporting</option><option>AI & Workflow Automation</option><option>Paid Ads & Campaign Support</option><option>Basic Video Editing & Design</option><option>Other / Not sure</option></select></label></div><label>Tell me about the project <textarea name="message" required rows="5" placeholder="What are you looking to solve?"></textarea></label><label>Budget range <small>(optional)</small><select name="budget"><option value="">Prefer to discuss</option><option>Under $500</option><option>$500–$1,500</option><option>$1,500–$5,000</option><option>$5,000+</option></select></label><div class="hidden-trap" aria-hidden="true"><label>Leave empty<input name="website" tabindex="-1" autocomplete="off"></label></div><button class="btn btn-primary" type="submit">Prepare My Inquiry <span>↗</span></button><p class="form-status" id="form-status" role="status">'''+e(contact_status)+''' </p></form></div><div class="contact-side"><span class="contact-side-label">CONTACT ME</span>'''+contact_links+''' <div class="contact-availability"><span class="live-dot"></span> OPEN TO REMOTE WORK & FREELANCE</div></div></div></section></main>'''+footer()
 (root/'index.html').write_text(home,encoding='utf-8')
 def demo_gallery(p):
  if p['slug']=='clinics-landing-page' and clinics_ready:

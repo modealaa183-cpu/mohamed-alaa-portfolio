@@ -160,10 +160,3 @@ main#top:has(.hero-wide){background:radial-gradient(ellipse at 7% 38%,#312345 0%
 /* Keep the portrait fixed; soften the name and lower it slightly. */
 @media(min-width:761px){.hero.hero-wide .hero-content h1{top:10%}.hero-wide .hero-word{letter-spacing:-.065em}}
 @media(max-width:760px){.hero.hero-wide .hero-content h1{top:31px}}
-
-/* Light service cards complement the light navigation while retaining violet accents. */
-.services-grid .service-card{display:flex;flex-direction:column;background:linear-gradient(150deg,#fcfafc,#f2edf8);color:#211a31;border:1px solid #e1d8ed;box-shadow:0 15px 35px #08061142}
-.services-grid .service-card:hover{border-color:#a17de1;box-shadow:0 18px 42px #0c071c65}
-.services-grid .service-card h3{color:#271f36}.services-grid .service-card strong{color:#3e3352}.services-grid .service-card p{color:#5b516b}
-.services-grid .service-number{color:#746287}.services-grid .service-symbol{background:#ebe2fb;border-color:#d3c0ef;color:#6843b1;box-shadow:none}
-.services-grid .service-card a{color:#6742b9;margin-top:auto}.services-grid .service-card a:hover{color:#48288d}

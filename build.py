@@ -166,6 +166,13 @@ home_style_v3 = '''<style id="mohamed-profile-v2">
 .portfolio-flow{background:linear-gradient(180deg,#141322 0px,#14132200 150px),url("assets/marketing-background.svg") center top/100% auto repeat-y,#101024}
 .personal-contacts{grid-template-columns:repeat(4,minmax(0,1fr));max-width:920px}.personal-contact-icon.instagram{color:#eea6d2}
 @media(max-width:760px){.portfolio-flow{background:linear-gradient(180deg,#141322 0px,#14132200 130px),linear-gradient(90deg,#10102440,transparent 28%,transparent 72%,#10102440),url("assets/marketing-background.svg") center top/100% auto repeat-y,#101024}.personal-contacts{grid-template-columns:repeat(2,minmax(0,1fr));max-width:360px}}
+</style>
+<style id="mohamed-seam-v4">
+.hero.hero-wide{border-bottom:0!important;box-shadow:none}
+.hero.hero-wide::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:clamp(115px,13vw,190px);z-index:2;pointer-events:none;background:linear-gradient(180deg,rgba(20,19,34,0) 0%,rgba(20,19,34,.35) 38%,#141322 100%)}
+.portfolio-flow{background:linear-gradient(180deg,#141322 0,#141322 22px,#14132200 220px),url("assets/marketing-background.svg") center top/100% auto repeat-y,#101024;border-top:0;box-shadow:none}
+.personal-about{border-top:0!important}
+@media(max-width:760px){.hero.hero-wide::after{height:85px}.portfolio-flow{background:linear-gradient(180deg,#141322 0,#141322 14px,#14132200 140px),linear-gradient(90deg,#10102440,transparent 28%,transparent 72%,#10102440),url("assets/marketing-background.svg") center top/100% auto repeat-y,#101024}}
 </style>'''
 home=head('Marketing Technology & AI Solutions Specialist','Dashboards, automation, marketing analytics and better digital experiences built by Mohamed Alaa.').replace('</head>',home_style_v3+'</head>')+header()+'''
 <main id="top"><section id="home" class="hero hero-editorial hero-wide">

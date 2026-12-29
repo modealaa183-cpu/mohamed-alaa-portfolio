@@ -88,8 +88,16 @@ def preview_path(p):
  if p['slug']=='clinics-landing-page' and clinics_ready: return 'assets/previews/clinics-real/home-hero.webp'
  ext='avif' if p['slug']=='identyra-studio' else 'svg'
  return 'assets/previews/'+p['slug']+'.'+ext
+card_summaries={
+ 'wedjat':'A social intelligence workspace for marketing analytics, recommendations and team workflows.',
+ 'almehwar-dashboard':'An anonymized showcase of social media reporting and performance analysis.',
+ 'identyra-studio':'A studio for creating employee ID cards and certificates from spreadsheets and photos.',
+ 'clinics-landing-page':'A digital schedule for exploring outpatient clinics, specialties and doctors.',
+ 'marketing-analytics':'A practical workflow for content analysis and performance reporting.',
+ 'healthcare-intelligence-demo':'An interactive marketing intelligence dashboard demo with fictional data.'
+}
 def projectcard(p):
- return f'''<a class="project-card" data-category="{p['category']}" href="work/{p['slug']}/"><div class="project-card-art"><img src="{preview_path(p)}" alt="{e('Actual Identyra Studio website collage' if p['slug']=='identyra-studio' else 'Illustrative demo preview of '+p['title'])}" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"/></div><div class="project-card-info"><div class="project-eyebrow">{p['tag']} <span>/{p['number']}</span></div><h3>{p['title']} <span class="project-arrow" aria-hidden="true">↗</span></h3><p>{p['summary']}</p><div class="project-meta"><span>{p['status']}</span><span>View case study ↗</span></div></div></a>'''
+ return f'''<a class="project-card" data-category="{p['category']}" href="work/{p['slug']}/"><div class="project-card-art"><img src="{preview_path(p)}" alt="{e('Actual Identyra Studio website collage' if p['slug']=='identyra-studio' else 'Illustrative demo preview of '+p['title'])}" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"/></div><div class="project-card-info project-card-simple"><h3>{e(p['title'])}</h3><p>{e(card_summaries.get(p['slug'],p['summary']))}</p></div></a>'''
 services=[
  [
   "01",
@@ -173,7 +181,8 @@ home_style_v3 = '''<style id="mohamed-profile-v2">
 .portfolio-flow{background:linear-gradient(180deg,#141322 0,#141322 22px,#14132200 220px),url("assets/marketing-background.svg") center top/100% auto repeat-y,#101024;border-top:0;box-shadow:none}
 .personal-about{border-top:0!important}
 @media(max-width:760px){.hero.hero-wide::after{height:85px}.portfolio-flow{background:linear-gradient(180deg,#141322 0,#141322 14px,#14132200 140px),linear-gradient(90deg,#10102440,transparent 28%,transparent 72%,#10102440),url("assets/marketing-background.svg") center top/100% auto repeat-y,#101024}}
-</style>'''
+</style>
+<style id="mohamed-simple-cards-v5">.project-card-info.project-card-simple{text-align:center;display:flex;align-items:center;flex-direction:column;justify-content:center;min-height:132px;gap:10px;padding:23px 18px 25px}.project-card-info.project-card-simple h3{font-family:Manrope,Arial,sans-serif;font-size:clamp(19px,2.1vw,27px);font-weight:800;display:block;color:#f3ecff;line-height:1.19;letter-spacing:-.035em;margin:0}.project-card-info.project-card-simple p{font-size:14px;line-height:1.6;max-width:360px;margin:0 auto;color:#c6bed5}@media(max-width:760px){.project-card-info.project-card-simple{min-height:107px;padding:20px 14px}.project-card-info.project-card-simple p{font-size:13px}}</style>'''
 home=head('Marketing Technology & AI Solutions Specialist','Dashboards, automation, marketing analytics and better digital experiences built by Mohamed Alaa.').replace('</head>',home_style_v3+'</head>')+header()+'''
 <main id="top"><section id="home" class="hero hero-editorial hero-wide">
 <div class="hero-content"><h1><span class="hero-word">Mohamed Alaa</span></h1>
